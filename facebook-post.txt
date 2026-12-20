@@ -1,0 +1,25 @@
+🌹 I wrote "I love you" 22,186 times — in 117 languages. ❤️
+
+Presenting Language of Love — a rose that blooms from thousands of sentences, built entirely with Python's built-in turtle module. No extra libraries, no shortcuts — just pure Python, mathematics and a little bit of love.
+
+✨ What happens in 25 seconds:
+🌱 Sentences streak in from every direction and form a rose bud
+🌸 The bud blooms into a full rose, sentence by sentence
+🔍 The camera dives into the petals — "আমি তোমাকে ভালোবাসি", "I Love You", "Eu te amo", "Ich liebe dich" and 113 more languages drift past
+🌹 The full rose rotates, and one line remains:
+"Love has no language, yet every language knows how to express it."
+
+💻 Built with:
+• Python turtle — 100% standard library, zero pip installs
+• 117 real translations embedded in a single file
+• 3D petal geometry, orbiting camera and a live code-editor panel
+• Interactive controls: pause, restart, seek, fullscreen
+
+From Bengali to Arabic, Chinese to Korean, Spanish to Swahili — every language knows these three words.
+
+Which language would you say it in? Tell us in the comments 👇
+
+— Shiboshree Roy (Devil)
+Qodora Software Solution Service Ltd., Banani, Dhaka
+
+#Python #PythonTurtle #CreativeCoding #GenerativeArt #LanguageOfLove #117Languages #ILoveYou #Programming #Coding #SoftwareDeveloper #Bangladesh #Dhaka #Qodora #OpenSource #Animation #Rose
