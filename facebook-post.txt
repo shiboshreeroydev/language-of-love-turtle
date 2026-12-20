@@ -17,6 +17,9 @@ Presenting Language of Love — a rose that blooms from thousands of sentences, 
 
 From Bengali to Arabic, Chinese to Korean, Spanish to Swahili — every language knows these three words.
 
+💻 Full source code (free, MIT):
+https://github.com/shiboshreeroydev/language-of-love-turtle
+
 Which language would you say it in? Tell us in the comments 👇
 
 — Shiboshree Roy (Devil)
