@@ -7,9 +7,21 @@
 
 > *“Love has no language, yet every language knows how to express it.”*
 
+<p align="center">
+  <img src="images/facebook-poster.png" alt="Language of Love poster" width="420">
+</p>
+
 A rose made of “I love you” written 22,186 times in 117 languages,
 rebuilt with Python's built-in **turtle** module only.
 No pip installs, no extra libraries.
+
+## Output
+
+| Bud | Bloom | Petal close-up | Final rose |
+|---|---|---|---|
+| ![Bud](images/output-bud.png) | ![Bloom](images/output-bloom.png) | ![Petal close-up](images/output-closeup.png) | ![Final rose](images/output-final-rose.png) |
+
+![Preview contact sheet](images/preview-contact-sheet.png)
 
 ## Run
 
